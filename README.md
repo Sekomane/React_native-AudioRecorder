@@ -54,7 +54,7 @@ The app requests microphone access. Make sure to allow permissions to use record
 
 -- The latest Android build APK can be downloaded from:
 
-https://expo.dev/accounts/rorisang904/projects/react-native-audio-recorder/builds/5fd32c47-5336-45d3-95d5-501d1053ce00
+https://drive.google.com/file/d/18o9FHrw8FQOZ1952C_OwduzXh0c2RUPe/view?usp=sharing
 
 #Tech Stack
 
